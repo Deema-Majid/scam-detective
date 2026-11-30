@@ -86,7 +86,7 @@ export function DecisionScreen() {
 export function MirrorBar({ value }: { value: number }) {
   const left = ((value - 50) / 50) * 100;
   return (
-    <div className="mt-3" aria-hidden>
+    <div className="mt-3" dir="ltr" aria-hidden>
       <div className="relative h-2 rounded-full bg-surface-2">
         <span className="absolute top-1/2 h-4 w-4 -translate-y-1/2 rounded-full border-2 border-bg bg-accent" style={{ insetInlineStart: `calc(${left}% - 8px)` }} />
       </div>
